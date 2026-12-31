@@ -22,7 +22,7 @@
 <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
 ## ◆ About Me
 
-I'm a **Full Stack Developer** with **3+ years** of experience designing, building and shipping production-grade web and mobile applications. I own the full product lifecycle — from system architecture and API design to polished UI, automated testing and cloud deployment.
+I'm a **Full Stack Developer** with **5+ years** of experience designing, building and shipping production-grade web and mobile applications. I own the full product lifecycle — from system architecture and API design to polished UI, automated testing and cloud deployment.
 
 ```ts
 const ismail = {
@@ -137,11 +137,6 @@ const ismail = {
 <!-- ═══════════════════════════ GITHUB STATS ═══════════════════════════ -->
 ## ◆ GitHub Analytics
 
-<p align="center">
-  <!-- Generated daily by .github/workflows/update-stats.yml -->
-  <img height="165" src="./profile/stats.svg" alt="GitHub stats" />
-  <img height="165" src="./profile/top-langs.svg" alt="Top languages" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Mismail9961&hide_border=true&background=0D1117&ring=6366F1&fire=818CF8&currStreakLabel=818CF8&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="GitHub streak" />
