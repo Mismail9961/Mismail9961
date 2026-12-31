@@ -40,13 +40,13 @@ const ismail = {
 <!-- ═══════════════════════════ WHAT I BUILD ═══════════════════════════ -->
 ## ◆ What I Build
 
-| | Capability | Highlights |
+| No. | Capability | Highlights |
 |:--:|:--|:--|
-| 📱 | **Cross-Platform Mobile Apps** | Native capabilities — deep linking, push notifications, biometric auth, offline-first |
-| 🌐 | **Full Stack Web Applications** | Scalable, maintainable microservices architecture |
-| ⚡ | **Real-Time Systems** | WebSockets and live data synchronisation |
-| 🔐 | **Secure APIs** | OAuth 2.0, JWT and encrypted data flows |
-| ☁️ | **Serverless Workflows** | AWS Lambda and Firebase Functions |
+| 01 | **Cross-Platform Mobile Apps** | Native capabilities — deep linking, push notifications, biometric auth, offline-first |
+| 02 | **Full Stack Web Applications** | Scalable, maintainable microservices architecture |
+| 03 | **Real-Time Systems** | WebSockets and live data synchronisation |
+| 04 | **Secure APIs** | OAuth 2.0, JWT and encrypted data flows |
+| 05 | **Serverless Workflows** | AWS Lambda and Firebase Functions |
 
 <br/>
 
@@ -113,15 +113,18 @@ const ismail = {
 <table>
   <tr>
     <td align="center" width="33%">
-      <h3>🧩 Clean Code</h3>
+      <sub>01</sub>
+      <h3>Clean Code</h3>
       Readable, maintainable systems that are easy to extend and hand off.
     </td>
     <td align="center" width="33%">
-      <h3>🎯 User-First</h3>
+      <sub>02</sub>
+      <h3>User-First</h3>
       Every technical decision starts with the person using the product.
     </td>
     <td align="center" width="33%">
-      <h3>⚖️ Pragmatic</h3>
+      <sub>03</sub>
+      <h3>Pragmatic</h3>
       The simplest solution that scales — no over-engineering.
     </td>
   </tr>
@@ -135,8 +138,9 @@ const ismail = {
 ## ◆ GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mismail9961&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0D1117&title_color=818CF8&icon_color=6366F1&text_color=C9D1D9&ring_color=6366F1" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mismail9961&layout=compact&hide_border=true&bg_color=0D1117&title_color=818CF8&text_color=C9D1D9" alt="Top languages" />
+  <!-- Generated daily by .github/workflows/update-stats.yml -->
+  <img height="165" src="./profile/stats.svg" alt="GitHub stats" />
+  <img height="165" src="./profile/top-langs.svg" alt="Top languages" />
 </p>
 
 <p align="center">
